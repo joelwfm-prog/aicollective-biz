@@ -7,7 +7,7 @@
 (function () {
   // Public Turnstile sitekey (safe to commit). The matching secret lives only
   // in the API service environment on the server.
-  var SITEKEY = '';
+  var SITEKEY = '0x4AAAAAAGkzFf1ZNUt89sVb';
 
   var readyQueue = [];
   var ready = false;
