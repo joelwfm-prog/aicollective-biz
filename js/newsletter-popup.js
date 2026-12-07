@@ -32,9 +32,12 @@
         '<p class="aic-nlpop__desc">The AI stuff that actually helps a Prairie business \u2014 plus partner-only deals. Free, forever.</p>',
         '<form class="aic-nlpop__form">',
           '<input class="aic-nlpop__input" type="email" required placeholder="you@yourbusiness.ca" aria-label="Email address" />',
+          '<div class="aic-hp" aria-hidden="true"><label>Leave this field empty<input name="aic_hp" type="text" tabindex="-1" autocomplete="off" /></label></div>',
+          '<div class="aic-turnstile aic-turnstile--popup"></div>',
           '<button class="aic-nlpop__btn" type="submit">Join free \u2192</button>',
         '</form>',
         '<p class="aic-nlpop__note" hidden>You\u2019re in. See you Thursday. \u2726</p>',
+        '<p class="aic-nlpop__err aic-form-err" role="alert" hidden></p>',
         '<p class="aic-nlpop__fine">No spam. Unsubscribe in one click.</p>',
       '</div>'
     ].join('');
@@ -51,24 +54,52 @@
       setTimeout(function () { wrap.remove(); }, 350);
     });
 
-    wrap.querySelector('.aic-nlpop__form').addEventListener('submit', function (e) {
+    var guard = window.AICFormGuard;
+    var popForm = wrap.querySelector('.aic-nlpop__form');
+    var widget = guard ? guard.render(wrap.querySelector('.aic-turnstile'), 'newsletter') : null;
+    var errEl = wrap.querySelector('.aic-nlpop__err');
+    var sending = false;
+
+    function showError(msg) {
+      errEl.textContent = msg;
+      errEl.hidden = false;
+    }
+
+    popForm.addEventListener('submit', function (e) {
       e.preventDefault();
+      if (sending) return;
       var email = wrap.querySelector('.aic-nlpop__input').value.trim();
       if (!email) return;
-      // Try backend if present; degrade gracefully if not (static host).
-      var done = function () {
-        wrap.querySelector('.aic-nlpop__form').hidden = true;
-        wrap.querySelector('.aic-nlpop__note').hidden = false;
-        remember(THIRTY_DAYS); // signed up: don't ask again for 30 days
-        setTimeout(function () { wrap.classList.remove('is-in'); setTimeout(function(){wrap.remove();}, 350); }, 2600);
-      };
-      try {
-        fetch('/api/subscribe', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ email: email, source: 'popup' })
-        }).then(done).catch(done);
-      } catch (err) { done(); }
+      var token = widget ? widget.getToken() : '';
+      if (!token) { showError(guard ? guard.VERIFY_MSG : 'Please refresh the page and try again.'); return; }
+      sending = true;
+      errEl.hidden = true;
+      fetch('/api/subscribe', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          email: email,
+          source: 'popup',
+          'cf-turnstile-response': token,
+          aic_hp: guard ? guard.honeypotValue(popForm) : ''
+        })
+      }).then(function (res) {
+        return res.json().catch(function () { return {}; }).then(function (data) {
+          if (res.ok && data.ok) {
+            popForm.hidden = true;
+            wrap.querySelector('.aic-nlpop__note').hidden = false;
+            remember(THIRTY_DAYS); // signed up: don't ask again for 30 days
+            setTimeout(function () { wrap.classList.remove('is-in'); setTimeout(function(){wrap.remove();}, 350); }, 2600);
+          } else {
+            showError(data.error || 'Something went wrong. Please try again in a moment.');
+          }
+        });
+      }).catch(function () {
+        showError('Something went wrong. Please check your connection and try again.');
+      }).then(function () {
+        sending = false;
+        if (widget) widget.reset();
+      });
     });
   }
 

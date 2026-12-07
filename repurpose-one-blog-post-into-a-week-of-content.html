@@ -188,7 +188,10 @@ Keep everything grounded in specifics from the article — no generic filler lik
   </footer>
 
   <script src="/js/main.js"></script>
+  <script src="/js/form-guard.js" defer></script>
   <script src="/js/newsletter-popup.js" defer></script>
+  <!-- Cloudflare Turnstile (bot check for the newsletter and intake forms) -->
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=aicTurnstileReady" defer></script>
   <!-- Cloudflare Web Analytics -->
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "97cebf5fa39844e0b24584649b8d1dd5"}'></script>
   <!-- End Cloudflare Web Analytics -->

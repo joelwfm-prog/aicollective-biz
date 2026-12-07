@@ -259,18 +259,60 @@
           <form class="newsletter__form" id="nlForm">
             <label class="sr-only" for="nlEmail">Email address</label>
             <input class="newsletter__input" id="nlEmail" type="email" placeholder="you@yourbusiness.ca" required />
+            <div class="aic-hp" aria-hidden="true">
+              <label for="nlHp">Leave this field empty</label>
+              <input id="nlHp" name="aic_hp" type="text" tabindex="-1" autocomplete="off" />
+            </div>
             <button class="btn btn--cyan btn--lg" type="submit">Join free</button>
+            <div class="aic-turnstile" id="nlTurnstile"></div>
           </form>
           <script>
-          document.getElementById('nlForm').addEventListener('submit', function(e){
-            e.preventDefault();
-            var em = document.getElementById('nlEmail').value.trim();
-            if(!em) return;
-            var done = function(){ document.getElementById('nlForm').reset(); document.getElementById('nlNote').hidden=false; };
-            fetch('/api/subscribe',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:em,source:'homepage'})}).then(done).catch(done);
+          document.addEventListener('DOMContentLoaded', function () {
+            var form = document.getElementById('nlForm');
+            var note = document.getElementById('nlNote');
+            var errEl = document.getElementById('nlErr');
+            var guard = window.AICFormGuard;
+            var widget = guard ? guard.render(document.getElementById('nlTurnstile'), 'newsletter') : null;
+            var sending = false;
+            function showError(msg) { errEl.textContent = msg; errEl.hidden = false; note.hidden = true; }
+            form.addEventListener('submit', function (e) {
+              e.preventDefault();
+              if (sending) return;
+              var em = document.getElementById('nlEmail').value.trim();
+              if (!em) return;
+              var token = widget ? widget.getToken() : '';
+              if (!token) { showError(guard ? guard.VERIFY_MSG : 'Please refresh the page and try again.'); return; }
+              sending = true;
+              errEl.hidden = true;
+              fetch('/api/subscribe', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                  email: em,
+                  source: 'homepage',
+                  'cf-turnstile-response': token,
+                  aic_hp: guard ? guard.honeypotValue(form) : ''
+                })
+              }).then(function (res) {
+                return res.json().catch(function () { return {}; }).then(function (data) {
+                  if (res.ok && data.ok) {
+                    form.reset();
+                    note.hidden = false;
+                  } else {
+                    showError(data.error || 'Something went wrong. Please try again in a moment.');
+                  }
+                });
+              }).catch(function () {
+                showError('Something went wrong. Please check your connection and try again.');
+              }).then(function () {
+                sending = false;
+                if (widget) widget.reset();
+              });
+            });
           });
           </script>
           <p id="nlNote" hidden style="margin-top:var(--space-4);font-size:var(--text-sm);color:var(--neon-lime)">You're in. Check your inbox to confirm — see you Thursday. ✦</p>
+          <p id="nlErr" class="aic-form-err" role="alert" hidden></p>
           <div class="newsletter__perks">
             <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg> Partner-only deals</span>
             <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg> No spam, ever</span>
@@ -308,7 +350,10 @@
   </footer>
 
   <script src="/js/main.js"></script>
+  <script src="/js/form-guard.js" defer></script>
   <script src="/js/newsletter-popup.js" defer></script>
+  <!-- Cloudflare Turnstile (bot check for the newsletter and intake forms) -->
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=aicTurnstileReady" defer></script>
   <!-- Cloudflare Web Analytics -->
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "97cebf5fa39844e0b24584649b8d1dd5"}'></script>
   <!-- End Cloudflare Web Analytics -->

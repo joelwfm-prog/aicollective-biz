@@ -55,6 +55,95 @@ function clientIp(req) {
 }
 const EMAIL_RE = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
 
+// ===== Bot protection =====
+// 1. Cloudflare Turnstile: the browser sends a single-use token, which we
+//    redeem at Siteverify. Fail closed: missing token, failed check, wrong
+//    action, unexpected hostname, network error or missing config => reject.
+// 2. Honeypot: a hidden field people never fill in.
+// 3. Reserved / test email domains that cannot receive mail.
+const TURNSTILE_SECRET = (process.env.TURNSTILE_SECRET || '').trim();
+const TURNSTILE_HOSTNAMES = new Set(
+  (process.env.TURNSTILE_HOSTNAMES || '')
+    .split(',')
+    .map((h) => h.trim().toLowerCase())
+    .filter(Boolean),
+);
+if (!TURNSTILE_SECRET) console.warn('[server] TURNSTILE_SECRET missing — form submissions will be rejected');
+if (TURNSTILE_HOSTNAMES.size === 0) console.warn('[server] TURNSTILE_HOSTNAMES missing — form submissions will be rejected');
+
+const VERIFY_ERROR = "We couldn't verify this request. Please refresh the page and try again.";
+const RESERVED_EMAIL_ERROR = 'Please use a real email address we can reply to.';
+
+function turnstileRemoteIp(req) {
+  // Behind Cloudflare + Caddy: CF-Connecting-IP is the visitor.
+  return String(req.headers['cf-connecting-ip'] || '').trim() || clientIp(req);
+}
+
+async function verifyTurnstile(req, expectedAction) {
+  const body = req.body || {};
+  const token = body['cf-turnstile-response'];
+  if (typeof token !== 'string' || token.length === 0 || token.length > 2048) return false;
+  if (!TURNSTILE_SECRET || TURNSTILE_HOSTNAMES.size === 0) return false;
+  let result;
+  try {
+    const r = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      signal: AbortSignal.timeout(10_000),
+      body: new URLSearchParams({
+        secret: TURNSTILE_SECRET,
+        response: token,
+        remoteip: turnstileRemoteIp(req),
+      }),
+    });
+    if (!r.ok) throw new Error(`siteverify ${r.status}`);
+    result = await r.json();
+  } catch (err) {
+    console.error('[turnstile] siteverify request failed:', err && err.message);
+    return false;
+  }
+  const hostname = String((result && result.hostname) || '').toLowerCase();
+  if (!result || result.success !== true || result.action !== expectedAction || !TURNSTILE_HOSTNAMES.has(hostname)) {
+    console.log('[turnstile] rejected', JSON.stringify({
+      success: !!(result && result.success),
+      action: result && result.action,
+      hostname,
+      errors: result && result['error-codes'],
+    }));
+    return false;
+  }
+  return true;
+}
+
+function honeypotFilled(req) {
+  const v = req.body && req.body.aic_hp;
+  if (v === undefined || v === null) return false;
+  return String(v).trim().length > 0;
+}
+
+// RFC 2606 / RFC 6761 reserved names: example.com/.org/.net, .test, .invalid,
+// .example, localhost. Subdomains of these are reserved too.
+const RESERVED_DOMAINS = ['example.com', 'example.org', 'example.net', 'test', 'invalid', 'example', 'localhost'];
+function isReservedEmailDomain(email) {
+  const at = String(email).lastIndexOf('@');
+  if (at < 0) return false;
+  const domain = String(email).slice(at + 1).trim().toLowerCase().replace(/\.+$/, '');
+  return RESERVED_DOMAINS.some((r) => domain === r || domain.endsWith('.' + r));
+}
+
+// Returns an HTTP status + error message if the request should be rejected
+// before any capture or email, otherwise null.
+async function botCheck(req, expectedAction) {
+  if (honeypotFilled(req)) {
+    console.log('[bot] honeypot filled on', req.path);
+    return { status: 400, error: VERIFY_ERROR };
+  }
+  if (!(await verifyTurnstile(req, expectedAction))) {
+    return { status: 403, error: VERIFY_ERROR };
+  }
+  return null;
+}
+
 async function sendEmail({ to, subject, html, text, replyTo }) {
   if (!CAN_SEND) { console.log('[email] (no cred) would send:', subject); return { ok: true, mock: true }; }
   const headers = { 'Content-Type': 'application/json' };
@@ -78,6 +167,9 @@ app.post('/api/subscribe', async (req, res) => {
   const email = String((req.body && req.body.email) || '').trim();
   const source = String((req.body && req.body.source) || 'site').trim().slice(0, 40);
   if (!EMAIL_RE.test(email)) return res.status(400).json({ ok: false, error: 'Please enter a valid email.' });
+  if (isReservedEmailDomain(email)) return res.status(400).json({ ok: false, error: RESERVED_EMAIL_ERROR });
+  const blocked = await botCheck(req, 'newsletter');
+  if (blocked) return res.status(blocked.status).json({ ok: false, error: blocked.error });
 
   const ts = new Date().toISOString();
   appendCsv(SUBS_CSV, [ts, email, source, clientIp(req)]);   // capture FIRST — never lose it
@@ -101,6 +193,10 @@ app.post('/api/intake', async (req, res) => {
     return res.status(400).json({ ok: false, error: 'Please describe what you want AI to do (at least a sentence).' });
   if (!EMAIL_RE.test(email.trim()))
     return res.status(400).json({ ok: false, error: 'Please enter a valid email so we can reply.' });
+  if (isReservedEmailDomain(email.trim()))
+    return res.status(400).json({ ok: false, error: RESERVED_EMAIL_ERROR });
+  const blocked = await botCheck(req, 'intake');
+  if (blocked) return res.status(blocked.status).json({ ok: false, error: blocked.error });
 
   const ts = new Date().toISOString();
   appendCsv(INTAKE_CSV, [ts, name, email, business, describe, consent ? 'yes' : 'no', clientIp(req)]);

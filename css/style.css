@@ -757,3 +757,21 @@ a.side-card:hover { transform: translateX(4px); border-color: var(--color-border
 }
 .custom-partner a { color: var(--neon-cyan); font-weight: 600; text-decoration: none; }
 .custom-partner a:hover { text-decoration: underline; }
+
+/* ---------- Form bot protection (honeypot + Turnstile) ---------- */
+.aic-hp {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+.aic-turnstile { flex-basis: 100%; width: 100%; min-height: 65px; }
+.aic-turnstile--popup { min-height: 65px; }
+.aic-form-err { margin-top: var(--space-3); font-size: var(--text-sm); font-weight: 600; color: var(--neon-orange); }
+.aic-nlpop__err { margin: 6px 0 0; font-size: 13px; }

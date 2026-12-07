@@ -166,6 +166,11 @@
               <input type="checkbox" id="consent" name="consent" />
               <span>Also send me The AI Collective Weekly — one plain-English AI email every Thursday. Unsubscribe anytime. (Optional)</span>
             </label>
+            <div class="aic-hp" aria-hidden="true">
+              <label for="intakeHp">Leave this field empty</label>
+              <input id="intakeHp" name="aic_hp" type="text" tabindex="-1" autocomplete="off" />
+            </div>
+            <div class="aic-turnstile" id="intakeTurnstile"></div>
             <div class="intake__submit">
               <button class="btn btn--primary btn--lg" type="submit" id="intakeSubmit">Map my AI solution →</button>
               <span class="intake__status" id="intakeStatus" role="status" aria-live="polite"></span>
@@ -217,25 +222,32 @@
   </footer>
 
   <script src="/js/main.js"></script>
+  <script src="/js/form-guard.js" defer></script>
   <script src="/js/newsletter-popup.js" defer></script>
+  <!-- Cloudflare Turnstile (bot check for the newsletter and intake forms) -->
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=aicTurnstileReady" defer></script>
   <!-- Cloudflare Web Analytics -->
   <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "97cebf5fa39844e0b24584649b8d1dd5"}'></script>
   <!-- End Cloudflare Web Analytics -->
 
   <script>
-    (function () {
+    document.addEventListener('DOMContentLoaded', function () {
       // Same-origin: Caddy proxies /api/* to the intake service on the server.
       const API = '';
       const form = document.getElementById('intakeForm');
       const statusEl = document.getElementById('intakeStatus');
       const btn = document.getElementById('intakeSubmit');
       if (!form) return;
+      const guard = window.AICFormGuard;
+      const widget = guard ? guard.render(document.getElementById('intakeTurnstile'), 'intake') : null;
       form.addEventListener('submit', async function (e) {
         e.preventDefault();
         const describe = form.describe.value.trim();
         const email = form.email.value.trim();
         if (describe.length < 10) { setStatus('err', 'Please describe what you want AI to do (a sentence or more).'); form.describe.focus(); return; }
         if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { setStatus('err', 'Please enter a valid email so we can reply.'); form.email.focus(); return; }
+        const token = widget ? widget.getToken() : '';
+        if (!token) { setStatus('err', guard ? guard.VERIFY_MSG : 'Please refresh the page and try again.'); return; }
         btn.disabled = true; setStatus('loading', 'Sending your request…');
         try {
           const res = await fetch(`${API}/api/intake`, {
@@ -243,6 +255,8 @@
             body: JSON.stringify({
               name: form.name.value.trim(), email, business: form.business.value.trim(),
               describe, consent: form.consent.checked,
+              'cf-turnstile-response': token,
+              aic_hp: guard ? guard.honeypotValue(form) : '',
             }),
           });
           const data = await res.json().catch(() => ({}));
@@ -258,10 +272,13 @@
           const body = encodeURIComponent('What I want AI to do:\n' + describe + '\n\nBusiness: ' + form.business.value.trim() + '\nEmail: ' + email);
           setStatus('ok', "Thanks! We're just finishing our contact setup — please email us at intheresults.com and we'll map out a solution.");
           window.location.href = 'mailto:hello@intheresults.com?subject=' + subject + '&body=' + body;
-        } finally { btn.disabled = false; }
+        } finally {
+          btn.disabled = false;
+          if (widget) widget.reset();
+        }
       });
       function setStatus(state, msg) { statusEl.dataset.state = state; statusEl.textContent = msg; }
-    })();
+    });
   </script>
 </body>
 </html>
