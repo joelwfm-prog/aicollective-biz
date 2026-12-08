@@ -53,6 +53,66 @@
     "ctaHref": "index.html#newsletter",
     "articles": [
       {
+        "href": "roll-out-ai-to-a-small-office-safely.html",
+        "image": "assets/feat-safety.png",
+        "imageAlt": "Neon shield with a keyhole and a checkmark, surrounded by locks and documents",
+        "tag": "Privacy",
+        "tagColor": "cyan",
+        "title": "How to roll out AI to a 10-person office safely",
+        "excerpt": "The privacy-first order: find out what staff use, decide what information may go into a tool, sign a policy, then train on real work.",
+        "kind": "Guide",
+        "readingTime": "7 min",
+        "date": "Dec 8, 2026"
+      },
+      {
+        "href": "copilot-claude-chatgpt-perplexity-data-storage.html",
+        "image": "assets/feat-safety.png",
+        "imageAlt": "Neon shield with a keyhole and a checkmark, surrounded by locks and documents",
+        "tag": "Comparison",
+        "tagColor": "magenta",
+        "title": "Copilot, Claude, ChatGPT or Perplexity: where is your data stored?",
+        "excerpt": "What each vendor's own documents say about storage, retention and training for business plans, as of December 2026.",
+        "kind": "Guide",
+        "readingTime": "9 min",
+        "date": "Dec 8, 2026"
+      },
+      {
+        "href": "what-an-ai-use-policy-should-include.html",
+        "image": "assets/feat-safety.png",
+        "imageAlt": "Neon shield with a keyhole and a checkmark, surrounded by locks and documents",
+        "tag": "Privacy",
+        "tagColor": "orange",
+        "title": "What an AI use policy should include",
+        "excerpt": "Eight points for a short policy at a small or regulated team, and what a policy cannot do on its own.",
+        "kind": "Guide",
+        "readingTime": "8 min",
+        "date": "Dec 8, 2026"
+      },
+      {
+        "href": "hands-on-1-on-1-ai-setup-vs-one-hour-session.html",
+        "image": "assets/feat-safety.png",
+        "imageAlt": "Neon shield with a keyhole and a checkmark, surrounded by locks and documents",
+        "tag": "Training",
+        "tagColor": "lime",
+        "title": "Why hands-on 1-on-1 AI setup beats a one-hour group session",
+        "excerpt": "A practical case for private, hands-on setup on each person's own account and tasks, and when a short session is enough.",
+        "kind": "Guide",
+        "readingTime": "6 min",
+        "date": "Dec 8, 2026"
+      },
+      {
+        "href": "ai-training-for-small-businesses-faq.html",
+        "image": "assets/feat-safety.png",
+        "imageAlt": "Neon shield with a keyhole and a checkmark, surrounded by locks and documents",
+        "tag": "Training",
+        "tagColor": "purple",
+        "title": "AI training for small businesses: your questions answered",
+        "excerpt": "Plain answers on what AI training involves, privacy and compliance, tools covered, coaching and what happens afterward.",
+        "kind": "FAQ",
+        "readingTime": "6 min",
+        "date": "Dec 8, 2026"
+      },
+      {
         "href": "automate-small-business-tasks.html",
         "image": "assets/feat-automate.png",
         "imageAlt": "Neon conveyor belt automating repetitive office tasks",

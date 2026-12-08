@@ -26,7 +26,7 @@
           "style": "bold"
         },
         {
-          "text": "As of December 2026, the vendors' own documents say different things about where business data is stored. Microsoft documents storage at rest in the tenant's Geo, and Canada is one of them. OpenAI lists Canada as a storage region for ChatGPT Enterprise and Edu. Anthropic's privacy center says data for its commercial products is stored in the US. We found no storage location stated in Perplexity's Enterprise help pages."
+          "text": "As of December 2026, the vendors' own documents say different things about where business data is stored. Microsoft documents storage at rest in the tenant's Geo, and Canada is one of them. OpenAI lists Canada as a storage region for ChatGPT Enterprise and Edu. Anthropic's privacy center says data for its commercial products is stored in the US. Perplexity's privacy notice says your data may be transferred, stored and processed in a country other than your own, including the US, but we found no stated storage location for Enterprise data in its help pages or Trust Center."
         }
       ]
     },
@@ -301,7 +301,23 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "We did not find a statement in those pages about where Enterprise data is stored. The help center points to Perplexity's Trust Center for its subprocessor list and security documents. If Perplexity is on your shortlist, ask in writing where data is stored and for the subprocessor list."
+          "text": "On location, Perplexity's Privacy Notice (last updated October 23, 2026) says that by submitting personal data to Perplexity, you agree to \"the transfer, storage, and processing of your data in a country other than your country of residence including, but not limited to, the United States\" ("
+        },
+        {
+          "text": "Perplexity Privacy Notice",
+          "style": "link",
+          "href": "https://www.perplexity.ai/hub/legal/privacy-policy"
+        },
+        {
+          "text": "). The notice does not name where data is stored, and it does not separate Enterprise plans from personal accounts. Its Trust Center lists subprocessors such as Amazon Web Services, Amazon Bedrock and Anthropic, each marked US ("
+        },
+        {
+          "text": "Perplexity Trust Center",
+          "style": "link",
+          "href": "https://trust.perplexity.ai/"
+        },
+        {
+          "text": "), but we did not find a stated storage location for Enterprise data there or in its help pages. If Perplexity is on your shortlist, ask in writing where Enterprise data is stored and for the full subprocessor list."
         }
       ]
     },
@@ -483,6 +499,22 @@
           "text": "What is Enterprise Max?",
           "style": "link",
           "href": "https://www.perplexity.ai/help-center/en/articles/12310544-what-is-enterprise-max"
+        },
+        {
+          "text": "; "
+        },
+        {
+          "text": "Privacy Notice",
+          "style": "link",
+          "href": "https://www.perplexity.ai/hub/legal/privacy-policy"
+        },
+        {
+          "text": "; "
+        },
+        {
+          "text": "Trust Center",
+          "style": "link",
+          "href": "https://trust.perplexity.ai/"
         },
         {
           "text": ". Office of the Privacy Commissioner of Canada: "
