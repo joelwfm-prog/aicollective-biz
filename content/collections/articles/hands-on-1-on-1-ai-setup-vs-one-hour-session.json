@@ -1,0 +1,208 @@
+{
+  "slug": "hands-on-1-on-1-ai-setup-vs-one-hour-session",
+  "meta": {
+    "title": "Why Hands-On 1-on-1 AI Setup Beats a One-Hour Group Session",
+    "description": "Why private, hands-on AI setup on each person's own account and tasks tends to stick better than a one-hour group demo, and when a short session is enough.",
+    "ogTitle": "Why hands-on 1-on-1 AI setup beats a one-hour group session",
+    "ogDescription": "A practical case for hands-on, one-on-one AI setup alongside group workshops, and where a short session is enough.",
+    "twitterCard": "summary_large_image"
+  },
+  "article": {
+    "headline": "Why hands-on 1-on-1 AI setup beats a one-hour group session",
+    "description": "A practical argument, not a research finding, for private hands-on AI setup on each person's own account and tasks, alongside group workshops, and when a one-hour session is enough.",
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  },
+  "crumbLabel": "1-on-1 AI setup vs a one-hour session",
+  "eyebrow": "Guide · Do It Right · ~6 min",
+  "heroTitle": "Why hands-on 1-on-1 AI setup beats a one-hour group session.",
+  "heroSub": "A practical case for setup on each person's own account and tasks, and where a short group session is still enough.",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "A one-hour group session shows what AI can do. ",
+          "style": "bold"
+        },
+        {
+          "text": "Hands-on 1-on-1 setup gets each person working in their own approved account, on their own tasks, with the privacy settings checked, and gives them someone to ask when a real question comes up later. For a team that handles client information, that second part is what makes AI use safe and routine."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "A note on evidence: ",
+          "style": "bold"
+        },
+        {
+          "text": "we do not have a study showing that 1-on-1 setup beats group training, and we are not going to invent one. This is a practical argument based on how AI tools are set up and used, and on how our network partner YourAI Build designs its program. YourAI Build is part of The AI Collective's network."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "heading": "What a one-hour group session does well"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "It gets everyone hearing the same message at once: what AI is, what it is good and bad at, and what the office's rules are. It is quick to schedule and a good way to start the conversation. If the goal is awareness, it can be enough."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "heading": "Where it falls short"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "An hour is not long enough to set up each person's account, try the tool on their own tasks and answer questions about their own work. People also tend to ask fewer questions in front of colleagues, especially about whether something is allowed. And the questions that matter most, such as \"can I use this for a client file?\", usually come up days later, when the trainer has gone."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "For a regulated team there is a privacy angle too. Business AI tools have settings that affect what is kept and who can see it. Depending on the tool and plan, some are controlled by an administrator and some by each person. Checking that every account is on the approved plan and set as agreed is straightforward one-on-one and easy to miss in a group demo."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "heading": "What hands-on 1-on-1 setup adds"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Their own tasks. ",
+          "style": "bold"
+        },
+        {
+          "text": "Each person works on the work they actually do, so they leave with something usable, such as a saved prompt or a checked workflow, not just an idea. YourAI Build's own guidance on team comfort makes the same point about practising on the team's real tasks with its own tools ("
+        },
+        {
+          "text": "YourAI Build: How do we get our team comfortable using AI?",
+          "style": "link",
+          "href": "https://yourai.build/resources/how-do-we-get-our-team-comfortable-using-ai/"
+        },
+        {
+          "text": ")."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "A setup that matches the policy. ",
+          "style": "bold"
+        },
+        {
+          "text": "The policy says which account to use and what never goes in. A private session is the place to confirm the account is the right one and the person knows what the rules mean for their own job."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "A place for private questions. ",
+          "style": "bold"
+        },
+        {
+          "text": "People can ask the \"is this allowed?\" and \"I think I made a mistake\" questions without an audience."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Coaching later, not just at the start. ",
+          "style": "bold"
+        },
+        {
+          "text": "Questions arise as people use the tools. Time they can book after the initial setup gets answered when they matter."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Training is also part of the accountability the OPC describes: its PIPEDA guidance tells organizations to deliver appropriate privacy training to employees ("
+        },
+        {
+          "text": "OPC: accountability",
+          "style": "link",
+          "href": "https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/p_principle/principles/p_accountability/"
+        },
+        {
+          "text": ")."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "heading": "How the program combines group and one-on-one time"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "YourAI Build's "
+        },
+        {
+          "text": "corporate AI training program",
+          "style": "link",
+          "href": "https://yourai.build/services/corporate-ai-training/"
+        },
+        {
+          "text": " runs 12 weeks, after a week-0 discovery. It uses group workshops built around the team's use cases for shared habits and rules. It adds three private 1-on-1 setup and coaching sessions per person: the first in weeks 1 to 2, and the other two bookable any time within 12 months. The signed AI use policy comes first, at kickoff, before any client data goes into a tool."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "heading": "When a one-hour session is enough"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "If your team will not handle client or personal information in AI tools, or you only want a first look at what AI can do, a short group session may be all you need. The more sensitive the information and the more people will use AI day to day, the more a private, hands-on setup is worth. For the order of steps in a full rollout, see "
+        },
+        {
+          "text": "How to roll out AI to a 10-person office safely",
+          "style": "link",
+          "href": "roll-out-ai-to-a-small-office-safely.html"
+        },
+        {
+          "text": "."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "How many one-on-one sessions does the program include?",
+      "answer": "Three private setup and coaching sessions per person, according to YourAI Build's program page. The first happens in weeks 1 to 2 so each person leaves with a working setup. The other two can be booked any time within 12 months."
+    },
+    {
+      "question": "Do we still need group workshops?",
+      "answer": "Yes. In YourAI Build's program, group workshops built around your team's use cases give everyone shared habits and the same rules. The one-on-one sessions cover each person's own account, tasks and questions."
+    },
+    {
+      "question": "Is there proof that 1-on-1 setup works better?",
+      "answer": "We do not have a study to point to. The case is practical: personal accounts and settings are easier to check one-on-one, people ask more openly in private, and coaching they can book later answers questions when they come up."
+    }
+  ]
+}

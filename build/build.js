@@ -122,6 +122,7 @@ const PAGES = [
 const COLLECTIONS = [
   { key: 'playbooks', template: 'playbook', navKey: 'playbooks.html', ogType: 'article' },
   { key: 'newsletter', template: 'newsletter', navKey: 'latest.html', ogType: 'article' },
+  { key: 'articles', template: 'article', navKey: 'latest.html', ogType: 'article' },
 ];
 
 // The homepage links to its own newsletter anchor as "#newsletter" rather than

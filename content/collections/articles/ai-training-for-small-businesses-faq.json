@@ -1,0 +1,137 @@
+{
+  "slug": "ai-training-for-small-businesses-faq",
+  "meta": {
+    "title": "AI Training for Small Businesses: FAQ | The AI Collective",
+    "description": "Plain answers on AI training for small and regulated Saskatchewan teams: what it involves, privacy and compliance, tools covered, one-on-one coaching and what happens afterward.",
+    "ogTitle": "AI training for small businesses: your questions answered",
+    "ogDescription": "Answers on what AI training involves, privacy first, for small and regulated Saskatchewan teams.",
+    "twitterCard": "summary_large_image"
+  },
+  "article": {
+    "headline": "AI training for small businesses: your questions answered",
+    "description": "Answers to common questions about AI training for small and regulated teams in Saskatchewan and Western Canada: what it involves, privacy and compliance, tools, coaching and aftercare.",
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  },
+  "crumbLabel": "AI training for small businesses: FAQ",
+  "eyebrow": "FAQ · Do It Right · ~6 min",
+  "heroTitle": "AI training for small businesses: your questions answered.",
+  "heroSub": "What good AI training involves, how privacy and compliance fit in, and what to ask before you book, for small and regulated Saskatchewan teams.",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Good AI training for a small business starts with the rules, not the tools. ",
+          "style": "bold"
+        },
+        {
+          "text": "It settles what information may go into an AI tool, then teaches people hands-on with their own work, one-on-one as well as in a group. The answers below use the corporate AI training program from our network partner "
+        },
+        {
+          "text": "YourAI Build",
+          "style": "link",
+          "href": "https://yourai.build/services/corporate-ai-training/"
+        },
+        {
+          "text": " as the example. YourAI Build is part of The AI Collective's network."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "This is general information, not legal advice. If you handle sensitive personal information or aren't sure which rules apply to you, talk to a lawyer or privacy advisor.",
+          "style": "italic"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Related guides: "
+        },
+        {
+          "text": "How to roll out AI to a 10-person office safely",
+          "style": "link",
+          "href": "roll-out-ai-to-a-small-office-safely.html"
+        },
+        {
+          "text": "; "
+        },
+        {
+          "text": "Copilot, Claude, ChatGPT or Perplexity: where is your data stored?",
+          "style": "link",
+          "href": "copilot-claude-chatgpt-perplexity-data-storage.html"
+        },
+        {
+          "text": "; "
+        },
+        {
+          "text": "What an AI use policy should include",
+          "style": "link",
+          "href": "what-an-ai-use-policy-should-include.html"
+        },
+        {
+          "text": "; "
+        },
+        {
+          "text": "Why hands-on 1-on-1 AI setup beats a one-hour group session",
+          "style": "link",
+          "href": "hands-on-1-on-1-ai-setup-vs-one-hour-session.html"
+        },
+        {
+          "text": "."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What does AI training for a small business involve?",
+      "answer": "Good training starts with how your team really works, then covers what information may go into AI tools, a short written policy, group workshops on your own tasks, and one-on-one setup and coaching. YourAI Build's program is built that way: a week-0 discovery, then 12 weeks of workshops and coaching, with optional support afterward."
+    },
+    {
+      "question": "Why start with privacy and compliance?",
+      "answer": "Because the risky moment is the first time someone pastes client information into a tool. In YourAI Build's program, discovery includes a check on what client information may be used with AI, and the AI use policy is signed at kickoff, before any client data goes into a tool."
+    },
+    {
+      "question": "How long does a corporate AI training program take?",
+      "answer": "YourAI Build's program is 12 weeks, plus a week-0 discovery before it starts. The one-on-one coaching can run longer: the first session is in weeks 1 to 2, and the other two can be booked within 12 months."
+    },
+    {
+      "question": "Does the training use our own work?",
+      "answer": "It should. YourAI Build describes group workshops built around your team's use cases, with real tasks from your business rather than generic demos. Ask any provider to show how they will use your own tasks and tools."
+    },
+    {
+      "question": "How do the one-on-one sessions work?",
+      "answer": "Each person gets three private setup and coaching sessions. The first is in weeks 1 to 2 so they leave with a working setup. The other two can be booked any time within 12 months, when they have real questions from their own work."
+    },
+    {
+      "question": "Which AI tools does the training cover?",
+      "answer": "YourAI Build compares Microsoft Copilot, Claude, ChatGPT and Perplexity for your team, including where each one stores data and which settings matter. The right choice depends on your licences, your work and your rules. We summarize what each vendor says about storage in a separate guide."
+    },
+    {
+      "question": "Will training make our business compliant?",
+      "answer": "No. Training cannot promise that. It can help you work out what your own rules allow, write that into a plain-English policy and teach your team to follow it. Your compliance contact or advisor confirms which client information may be used. This is general information, not legal advice."
+    },
+    {
+      "question": "Do we need an AI use policy before training?",
+      "answer": "Yes, before client data goes into any tool. A short written policy that everyone signs gives the team one starting rule. In YourAI Build's program it is written with your team and signed at kickoff. Our guide on what to include covers the points a policy should cover."
+    },
+    {
+      "question": "What happens after the training ends?",
+      "answer": "Your team keeps the policy, the SOPs and the checklists written with your staff. YourAI Build also offers optional weekly office hours and follow-up support, so questions have somewhere to go as the tools change."
+    },
+    {
+      "question": "Do we need an IT department?",
+      "answer": "No. YourAI Build's page says you do not need an IT department. Someone should own the accounts and the policy, such as the owner or office manager."
+    },
+    {
+      "question": "How much does it cost?",
+      "answer": "We do not publish prices here. YourAI Build quotes the corporate AI training program after a short call about your team and the information you handle."
+    }
+  ]
+}

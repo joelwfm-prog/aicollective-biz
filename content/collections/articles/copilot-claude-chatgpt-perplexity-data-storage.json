@@ -1,0 +1,519 @@
+{
+  "slug": "copilot-claude-chatgpt-perplexity-data-storage",
+  "meta": {
+    "title": "Copilot vs Claude vs ChatGPT vs Perplexity: Where Is Your Data Stored?",
+    "description": "What Microsoft, OpenAI, Anthropic and Perplexity's own documents say about data storage, retention and training for business plans, as of December 2026, for regulated teams.",
+    "ogTitle": "Copilot vs Claude vs ChatGPT vs Perplexity: where is your data stored?",
+    "ogDescription": "What each vendor's own documents say about where business data is stored, as of December 2026.",
+    "twitterCard": "summary_large_image"
+  },
+  "article": {
+    "headline": "Copilot vs Claude vs ChatGPT vs Perplexity for regulated firms: where data is stored (December 2026)",
+    "description": "A source-by-source reading of what Microsoft, OpenAI, Anthropic and Perplexity say in their own documents about storage location, retention and training for business plans, as of December 2026.",
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  },
+  "crumbLabel": "Copilot vs Claude vs ChatGPT: data storage",
+  "eyebrow": "Comparison · Do It Right · ~9 min",
+  "heroTitle": "Copilot, Claude, ChatGPT or Perplexity: where is your data stored?",
+  "heroSub": "What each vendor's own documents say about storage, retention and training for business plans, as of December 2026. No rankings and no prices.",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "No single tool is the right answer for every regulated firm. ",
+          "style": "bold"
+        },
+        {
+          "text": "As of December 2026, the vendors' own documents say different things about where business data is stored. Microsoft documents storage at rest in the tenant's Geo, and Canada is one of them. OpenAI lists Canada as a storage region for ChatGPT Enterprise and Edu. Anthropic's privacy center says data for its commercial products is stored in the US. We found no storage location stated in Perplexity's Enterprise help pages."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Storage is only one of the questions. Retention, where requests are processed, training and extra copies kept for safety review matter too, and the documents answer them differently."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "How we checked: we read each vendor page linked below in December 2026 and restate only what it says. Vendors change these pages, so open the page itself and your contract before you decide. Where a page is unclear, we say so. This is general information, not legal advice. If you handle sensitive personal information or aren't sure which rules apply to you, talk to a lawyer or privacy advisor.",
+          "style": "italic"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "heading": "Four questions to ask about any AI tool"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Where is the content stored at rest? ",
+          "style": "bold"
+        },
+        {
+          "text": "That is storage. "
+        },
+        {
+          "text": "Where is it processed? ",
+          "style": "bold"
+        },
+        {
+          "text": "The place a request is processed can differ from the place it is stored. "
+        },
+        {
+          "text": "How long is it kept, and who can delete it? ",
+          "style": "bold"
+        },
+        {
+          "text": "Is it used to train models? ",
+          "style": "bold"
+        },
+        {
+          "text": "And what copies does the vendor keep for safety or abuse monitoring?"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "heading": "Microsoft 365 Copilot"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Microsoft's data residency page says the content of interactions with Microsoft 365 Copilot (the prompt, the response and citations) and the related semantic index are stored at rest in the relevant Local Region Geography ("
+        },
+        {
+          "text": "Microsoft Learn: Data Residency for Microsoft 365 Copilot Offerings",
+          "style": "link",
+          "href": "https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-service-copilot-offerings?view=o365-worldwide"
+        },
+        {
+          "text": "). Microsoft's summary of its Product Terms says that if a customer provisions its tenant in Canada, Microsoft will store any stored content of interactions with Microsoft 365 Copilot at rest only within that Geo, and it adds that the official Product Terms prevail if the summary differs ("
+        },
+        {
+          "text": "Microsoft Learn: Product Terms Data Residency",
+          "style": "link",
+          "href": "https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-product-terms-dr?view=o365-worldwide"
+        },
+        {
+          "text": "). Separate add-ons, Advanced Data Residency and Multi-Geo, give further commitments."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Microsoft's Copilot privacy page says prompts, responses and data accessed through Microsoft Graph are not used to train foundation models, and that customers outside the EU may have their queries processed in the US, EU or other regions ("
+        },
+        {
+          "text": "Microsoft Learn: Data, Privacy, and Security for Microsoft Copilot",
+          "style": "link",
+          "href": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy"
+        },
+        {
+          "text": "). So \"stored in Canada\" and \"processed in Canada\" are different questions. The pages we read do not say that all processing stays in Canada."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "heading": "ChatGPT (Business and Enterprise)"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "OpenAI's business data page says that by default it does not use data from ChatGPT Enterprise, Business, Edu or its API for training ("
+        },
+        {
+          "text": "OpenAI: Business data privacy, security, and compliance",
+          "style": "link",
+          "href": "https://openai.com/business-data/"
+        },
+        {
+          "text": ")."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Enterprise and Edu. ",
+          "style": "bold"
+        },
+        {
+          "text": "OpenAI's help center says eligible customers can choose to store content at rest in a listed region, and Canada is on the list. It describes the option for \"new ChatGPT Enterprise/Edu customers\". It lists inference residency, where the model runs, only for Europe, the United States and the United Arab Emirates, so Canada is not listed there. It also says workspace metadata, billing information and some transient processing may sit outside the chosen region ("
+        },
+        {
+          "text": "OpenAI Help Center: data residency for ChatGPT",
+          "style": "link",
+          "href": "https://help.openai.com/articles/9903489-data-residency-and-inference-residency-for-chatgpt"
+        },
+        {
+          "text": ")."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Business. ",
+          "style": "bold"
+        },
+        {
+          "text": "A separate OpenAI page says you can choose where a workspace's content is stored \"where available\", at checkout for a new workspace. You cannot turn residency on or change the region for an existing workspace. The page does not list the regions. It says that if you choose a region outside the US, a copy of every prompt and response is also stored in the US \"for a limited time\" for safety and abuse monitoring, and that the choice does not determine where requests are processed ("
+        },
+        {
+          "text": "OpenAI Help Center: where your ChatGPT Business content is stored",
+          "style": "link",
+          "href": "https://help.openai.com/en/articles/20001418-where-your-chatgpt-business-content-is-stored"
+        },
+        {
+          "text": "). The page does not say how long \"a limited time\" is."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "heading": "Claude (Team, Enterprise and API)"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Anthropic's privacy center says that by default it will not use inputs or outputs from its commercial products, such as Claude for Work and the Anthropic API, to train its models. The exception is feedback: if someone reports feedback with the thumbs up or down button, Anthropic may use that conversation, and stores it for up to five years. Owners of Team and Enterprise plans can turn the feedback setting off ("
+        },
+        {
+          "text": "Anthropic Privacy Center: Is my data used for model training?",
+          "style": "link",
+          "href": "https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training"
+        },
+        {
+          "text": ")."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "On location, Anthropic's page about commercial products such as Claude Enterprise and the Anthropic API, dated June 15, 2026, says it may route customer traffic to select countries in the US, Europe, Asia and Australia, and states: \"data is stored in the US\" ("
+        },
+        {
+          "text": "Anthropic Privacy Center: Where are your servers located?",
+          "style": "link",
+          "href": "https://privacy.claude.com/en/articles/7996890-where-are-your-servers-located-do-you-host-your-models-on-eu-servers"
+        },
+        {
+          "text": "). That is one sentence on a page mostly about routing, and we did not find a Canadian-storage option for Claude's own plans in the documents we read."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Anthropic's regional compliance page describes regional storage and processing choices for Claude used through AWS Bedrock, Google Cloud Vertex and Microsoft Foundry. Its table lists Canada as included for AWS Bedrock and not included for the other two ("
+        },
+        {
+          "text": "Claude: Regional compliance",
+          "style": "link",
+          "href": "https://claude.com/regional-compliance"
+        },
+        {
+          "text": "). That is a different way of accessing Claude from subscribing to its own plans, so ask Anthropic or a cloud reseller which one applies to you."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "On retention, Anthropic says it keeps chats in the product for Claude for Work, you can delete them at any time, and deleted chats are removed from its back-end storage within 30 days. Chats flagged for usage-policy violations can be kept for up to two years ("
+        },
+        {
+          "text": "Anthropic Privacy Center: How long do you store my organization's data?",
+          "style": "link",
+          "href": "https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data"
+        },
+        {
+          "text": "). Its help center says custom retention controls are available on Enterprise plans ("
+        },
+        {
+          "text": "Claude Help Center",
+          "style": "link",
+          "href": "https://support.claude.com/en/articles/10440198-configure-custom-data-retention-controls-for-enterprise-plans"
+        },
+        {
+          "text": ")."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "heading": "Perplexity (Enterprise)"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Perplexity's help center says Enterprise data is never used to train or fine-tune its models, and that its agreements with third-party model providers prevent training on that data. It says files attached to sessions are deleted after seven days on Enterprise plans, and that organizations with at least one Enterprise Max seat, or 50 or more Enterprise Pro seats, can set how long sessions are kept ("
+        },
+        {
+          "text": "Perplexity Help Center: data retention and privacy",
+          "style": "link",
+          "href": "https://www.perplexity.ai/help-center/en/articles/11187708-data-retention-and-privacy-for-enterprise-organizations-and-users"
+        },
+        {
+          "text": "; "
+        },
+        {
+          "text": "Data Retention for Enterprise",
+          "style": "link",
+          "href": "https://www.perplexity.ai/help-center/en/articles/11652701-data-retention-for-enterprise"
+        },
+        {
+          "text": "; "
+        },
+        {
+          "text": "What is Enterprise Max?",
+          "style": "link",
+          "href": "https://www.perplexity.ai/help-center/en/articles/12310544-what-is-enterprise-max"
+        },
+        {
+          "text": ")."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "We did not find a statement in those pages about where Enterprise data is stored. The help center points to Perplexity's Trust Center for its subprocessor list and security documents. If Perplexity is on your shortlist, ask in writing where data is stored and for the subprocessor list."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "heading": "How to use this when you choose"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Start from what you already run. If your office is on Microsoft 365, Copilot's storage commitments attach to your tenant, which makes it the simplest to check against what you already have. The other three are separate subscriptions with their own terms. Match the plan to the page: each vendor above describes business, Enterprise or Edu plans, and personal plans can have different terms. Ask for the contract terms, including the data processing addendum, rather than relying on a help page."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Where a tool handles personal information outside Canada, the OPC's accountability guidance describes three steps: assess the risks, ensure comparable protection by contract or other means, and be transparent with customers ("
+        },
+        {
+          "text": "OPC: accountability",
+          "style": "link",
+          "href": "https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/p_principle/principles/p_accountability/"
+        },
+        {
+          "text": "). A tool with no Canadian storage option is not automatically ruled out, and Canadian storage does not by itself make a tool compliant. Storage location is one input into a risk assessment, which your compliance contact or advisor should sign off. Your regulator, insurer or business partners may also have their own list of approved tools."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "YourAI Build, part of The AI Collective's network, includes this comparison in its "
+        },
+        {
+          "text": "corporate AI training program",
+          "style": "link",
+          "href": "https://yourai.build/services/corporate-ai-training/"
+        },
+        {
+          "text": ": Microsoft Copilot, Claude, ChatGPT and Perplexity, including where each one stores data, set against your team's licences and rules before anyone starts using them."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "heading": "Sources, all read in December 2026"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Microsoft: "
+        },
+        {
+          "text": "Data Residency for Microsoft 365 Copilot Offerings",
+          "style": "link",
+          "href": "https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-service-copilot-offerings?view=o365-worldwide"
+        },
+        {
+          "text": "; "
+        },
+        {
+          "text": "Product Terms Data Residency",
+          "style": "link",
+          "href": "https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-product-terms-dr?view=o365-worldwide"
+        },
+        {
+          "text": "; "
+        },
+        {
+          "text": "Data, Privacy, and Security for Microsoft Copilot",
+          "style": "link",
+          "href": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "OpenAI: "
+        },
+        {
+          "text": "Business data privacy, security, and compliance",
+          "style": "link",
+          "href": "https://openai.com/business-data/"
+        },
+        {
+          "text": "; "
+        },
+        {
+          "text": "Data residency and inference residency for ChatGPT",
+          "style": "link",
+          "href": "https://help.openai.com/articles/9903489-data-residency-and-inference-residency-for-chatgpt"
+        },
+        {
+          "text": "; "
+        },
+        {
+          "text": "Where your ChatGPT Business content is stored",
+          "style": "link",
+          "href": "https://help.openai.com/en/articles/20001418-where-your-chatgpt-business-content-is-stored"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Anthropic: "
+        },
+        {
+          "text": "Is my data used for model training?",
+          "style": "link",
+          "href": "https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training"
+        },
+        {
+          "text": "; "
+        },
+        {
+          "text": "Where are your servers located?",
+          "style": "link",
+          "href": "https://privacy.claude.com/en/articles/7996890-where-are-your-servers-located-do-you-host-your-models-on-eu-servers"
+        },
+        {
+          "text": "; "
+        },
+        {
+          "text": "How long do you store my organization's data?",
+          "style": "link",
+          "href": "https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data"
+        },
+        {
+          "text": "; "
+        },
+        {
+          "text": "Regional compliance",
+          "style": "link",
+          "href": "https://claude.com/regional-compliance"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Perplexity: "
+        },
+        {
+          "text": "Data retention and privacy for Enterprise organizations",
+          "style": "link",
+          "href": "https://www.perplexity.ai/help-center/en/articles/11187708-data-retention-and-privacy-for-enterprise-organizations-and-users"
+        },
+        {
+          "text": "; "
+        },
+        {
+          "text": "Data Retention for Enterprise",
+          "style": "link",
+          "href": "https://www.perplexity.ai/help-center/en/articles/11652701-data-retention-for-enterprise"
+        },
+        {
+          "text": "; "
+        },
+        {
+          "text": "What is Enterprise Max?",
+          "style": "link",
+          "href": "https://www.perplexity.ai/help-center/en/articles/12310544-what-is-enterprise-max"
+        },
+        {
+          "text": ". Office of the Privacy Commissioner of Canada: "
+        },
+        {
+          "text": "Accountability",
+          "style": "link",
+          "href": "https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/p_principle/principles/p_accountability/"
+        },
+        {
+          "text": "."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does Microsoft 365 Copilot keep data in Canada?",
+      "answer": "Microsoft's documents say stored content of Copilot interactions is kept at rest in the Geo where your tenant is provisioned, and Canada is a listed Geo. They also say queries from customers outside the EU may be processed in the US, EU or other regions, so storage and processing are separate questions. Check Microsoft's current Product Terms for your tenant."
+    },
+    {
+      "question": "Does ChatGPT offer Canadian data storage?",
+      "answer": "OpenAI lists Canada as a storage region for eligible ChatGPT Enterprise and Edu workspaces. For ChatGPT Business, it says you can choose a region at checkout where available, but a copy of prompts and responses is also kept in the US for a limited time if you pick a region outside the US. Its Business page does not list the regions."
+    },
+    {
+      "question": "Does Claude store data in Canada?",
+      "answer": "Anthropic's privacy center says data for its commercial products is stored in the US. Its regional compliance page lists Canada for Claude accessed through AWS Bedrock, which is a different route from Claude's own plans. We found no Canadian-storage option for Claude's own plans in the documents we read."
+    },
+    {
+      "question": "Do these tools train on our business data?",
+      "answer": "The business-plan documents from all four vendors say not by default. Microsoft says Copilot prompts and responses are not used to train foundation models. OpenAI and Anthropic say they do not train on business data by default, and Perplexity says Enterprise data is never used for training. Personal plans can differ, and Anthropic notes that submitted feedback can be used."
+    }
+  ]
+}

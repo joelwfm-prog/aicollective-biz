@@ -1,0 +1,266 @@
+{
+  "slug": "roll-out-ai-to-a-small-office-safely",
+  "meta": {
+    "title": "How to Roll Out AI to a 10-Person Office Safely | The AI Collective",
+    "description": "The order that keeps client information out of the wrong tool: find out what staff use, set the privacy rules, sign a policy, then train on real work. For small Saskatchewan teams.",
+    "ogTitle": "How to roll out AI to a 10-person office safely",
+    "ogDescription": "A privacy-first order of steps for rolling out AI in a small or regulated Saskatchewan office.",
+    "twitterCard": "summary_large_image"
+  },
+  "article": {
+    "headline": "How to roll out AI to a 10-person office safely: a privacy-first plan for Saskatchewan teams",
+    "description": "A step-by-step order for rolling out AI in a small office: find out what staff already use, decide what information may go into a tool, sign a policy, then train on real work.",
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  },
+  "crumbLabel": "Roll out AI to a small office safely",
+  "eyebrow": "Guide · Do It Right · ~7 min",
+  "heroTitle": "How to roll out AI to a 10‑person office safely.",
+  "heroSub": "Privacy first: the order that keeps client information out of the wrong tool, for small and regulated Saskatchewan teams.",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Roll AI out in this order: ",
+          "style": "bold"
+        },
+        {
+          "text": "find out how your team already works and which AI tools they already use, decide in writing what information may go into an AI tool, put everyone on approved business accounts, then train people hands-on with their own tasks. The privacy decision comes before the training, not after."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "This is general information, not legal advice. If you handle sensitive personal information or aren't sure which rules apply to you, talk to a lawyer or privacy advisor.",
+          "style": "italic"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "heading": "1. Find out what your team already uses"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Before you choose a tool, ask. Some staff may already be using AI on personal accounts to draft emails or summarize documents, and it is easier to set rules for what is really happening than for what you imagine is happening. Ask each person which tools they use, what for, and what kind of information they paste in. Treat it as a question, not an investigation. The goal is an honest list."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "If you can, add a one-week task log: each person notes the repetitive tasks they do. Later, that list tells you which tasks are worth moving to AI first."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "heading": "2. Decide what information may go into an AI tool"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Everything else depends on this decision. List the kinds of information your office handles, such as client names and contact details, financial records, health information, employee records and anything shared in confidence. Then mark which kinds never go into an AI tool, which may go in only with identifying details removed, and which are fine."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "The Office of the Privacy Commissioner of Canada (OPC) advises businesses using AI to make sure their use of personal information lines up with the purpose it was collected for and, whenever possible, to use anonymized or de-identified data ("
+        },
+        {
+          "text": "OPC: AI, privacy, and your business",
+          "style": "link",
+          "href": "https://priv.gc.ca/en/privacy-topics/technology/artificial-intelligence/ai_business/"
+        },
+        {
+          "text": "). If you work in a regulated field, your regulator, insurer or business partners may also have their own rules or approved-tool lists. Check them now."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "heading": "3. Write a short policy and have everyone sign it before client data goes in"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Put the decisions on one page: approved tools, what never goes in, who checks AI output and who to ask. Have everyone read and sign it before real client information goes into any AI tool. A policy sets rules. It does not technically stop a vendor from storing what you send it, which is why the next step matters."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "For what the page should contain, see "
+        },
+        {
+          "text": "What an AI use policy should include",
+          "style": "link",
+          "href": "what-an-ai-use-policy-should-include.html"
+        },
+        {
+          "text": ". For a fill-in-the-blank starter, use "
+        },
+        {
+          "text": "Playbook D",
+          "style": "link",
+          "href": "small-business-ai-policy-template.html"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "heading": "4. Put everyone on approved business accounts"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Vendors publish different data terms for personal and business plans. Anthropic's privacy center, for example, documents its commercial products separately from its consumer products and says that by default it does not use inputs or outputs from commercial products to train its models ("
+        },
+        {
+          "text": "Anthropic",
+          "style": "link",
+          "href": "https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training"
+        },
+        {
+          "text": "). OpenAI says the same by default for ChatGPT Enterprise and ChatGPT Business ("
+        },
+        {
+          "text": "OpenAI",
+          "style": "link",
+          "href": "https://openai.com/business-data/"
+        },
+        {
+          "text": "), and Microsoft says prompts and responses in Microsoft 365 Copilot are not used to train its foundation models ("
+        },
+        {
+          "text": "Microsoft",
+          "style": "link",
+          "href": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy"
+        },
+        {
+          "text": "). Where each tool stores data differs, though. We compare that in "
+        },
+        {
+          "text": "Copilot, Claude, ChatGPT or Perplexity: where is your data stored?",
+          "style": "link",
+          "href": "copilot-claude-chatgpt-perplexity-data-storage.html"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "If a tool handles personal information outside Canada, the OPC's guidance on accountability asks organizations to assess the risks, make sure by contract or other means that the provider gives comparable protection, and be open with customers that their information may be handled in another jurisdiction ("
+        },
+        {
+          "text": "OPC: accountability",
+          "style": "link",
+          "href": "https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/p_principle/principles/p_accountability/"
+        },
+        {
+          "text": "). Have one person, such as the owner or office manager, create and manage the accounts, so seats are removed when someone leaves."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "heading": "5. Train people on their own work, together and one-on-one"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "A demo shows what AI can do. Practice on your own tasks, in your own accounts, is what changes how people work on Monday. Group sessions build shared habits and shared rules. One-on-one time lets each person set up their own account and ask questions about their own work that they might not raise in front of colleagues. We explain why in "
+        },
+        {
+          "text": "Why hands-on 1-on-1 AI setup beats a one-hour group session",
+          "style": "link",
+          "href": "hands-on-1-on-1-ai-setup-vs-one-hour-session.html"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "If you would rather not run this yourself, our network partner YourAI Build runs this sequence as a "
+        },
+        {
+          "text": "corporate AI training program",
+          "style": "link",
+          "href": "https://yourai.build/services/corporate-ai-training/"
+        },
+        {
+          "text": ": a discovery step that includes a check on what client information may be used with AI, a signed AI use policy before any client data goes into a tool, group workshops built around your team's use cases, and private 1-on-1 setup and coaching for each person. YourAI Build is part of The AI Collective's network."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "heading": "6. Check in after a month"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Ask what is being used, what is working and what is confusing. If someone put something into a tool that the policy says should stay out, treat it first as a gap in the rules or the training. Update the policy whenever you add a tool, and keep one rule fixed: a person reads AI output before it reaches a customer."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "heading": "What this guide does not cover"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Saskatchewan has its own access and privacy laws, overseen by the "
+        },
+        {
+          "text": "Saskatchewan Information and Privacy Commissioner",
+          "style": "link",
+          "href": "https://oipc.sk.ca/"
+        },
+        {
+          "text": ", and some professions have their own rules. Which ones apply depends on your work. This guide covers the order of steps, not what any specific law requires of you."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Who should be in charge of AI rules in a small office?",
+      "answer": "Name one person. The OPC's accountability guidance for PIPEDA says an organization should appoint someone to be responsible for its privacy compliance. In a small office that can be the owner or the office manager. What matters is that staff know who to ask."
+    },
+    {
+      "question": "Should we ban AI until the policy is ready?",
+      "answer": "Not necessarily, but make the line clear. A reasonable interim rule is that no client or personal information goes into any AI tool until the policy is signed. Tasks that do not involve that information, such as drafting a general announcement, can continue. This is practical guidance, not a legal requirement."
+    },
+    {
+      "question": "How long does a safe rollout take?",
+      "answer": "It depends on how many tools you use and what information you handle. The first steps, asking what people use, deciding what information is off-limits and writing a one-page policy, do not need outside help. YourAI Build's corporate AI training program runs 12 weeks, after a week-0 discovery."
+    }
+  ]
+}

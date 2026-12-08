@@ -999,6 +999,90 @@
           ]
         }
       ]
+    },
+
+    {
+      "key": "articles",
+      "label": "Guides & FAQs",
+      "folder": "collections/articles",
+      "template": "article",
+      "slugFrom": "slug",
+      "maxItems": 100,
+      "sortBy": "slug",
+      "fields": [
+        {
+          "key": "slug",
+          "label": "Web address",
+          "help": "Becomes the page filename, e.g. \"what-an-ai-use-policy-should-include\" publishes at /what-an-ai-use-policy-should-include.html. Changing this breaks existing links.",
+          "type": "text",
+          "required": true,
+          "maxLength": 60
+        },
+        {
+          "key": "meta",
+          "label": "Search & social",
+          "type": "group",
+          "fields": [
+            { "key": "title", "label": "Browser tab & Google title", "help": "Aim for 50-60 characters.", "type": "text", "required": true, "maxLength": 75 },
+            { "key": "description", "label": "Google description", "help": "Aim for 150-160 characters.", "type": "textarea", "required": true, "maxLength": 200, "assist": true },
+            { "key": "ogTitle", "label": "Social share title", "type": "text", "required": true, "maxLength": 75 },
+            { "key": "ogDescription", "label": "Social share description", "type": "textarea", "required": true, "maxLength": 200, "assist": true },
+            { "key": "twitterCard", "label": "Twitter card style", "type": "select", "readOnly": true, "options": [{ "value": "summary_large_image", "label": "Large image" }, { "value": "summary", "label": "Small image" }] }
+          ]
+        },
+        {
+          "key": "article",
+          "label": "Structured data",
+          "help": "Machine-readable article information for Google. Not shown on the page.",
+          "type": "group",
+          "fields": [
+            { "key": "headline", "label": "Headline for Google", "type": "text", "required": true, "maxLength": 110 },
+            { "key": "description", "label": "Description for Google", "type": "textarea", "required": true, "maxLength": 250 },
+            { "key": "datePublished", "label": "Published", "type": "date", "required": true },
+            { "key": "dateModified", "label": "Last updated", "type": "date", "required": true }
+          ]
+        },
+        { "key": "crumbLabel", "label": "Breadcrumb label", "help": "The last item in the \"Home / Latest / …\" trail. 48 characters is two lines.", "type": "text", "required": true, "maxLength": 48 },
+        { "key": "eyebrow", "label": "Small label above the headline", "type": "text", "required": true, "maxLength": 56 },
+        { "key": "heroTitle", "label": "Headline", "type": "text", "required": true, "maxLength": 70 },
+        { "key": "heroSub", "label": "Sub-heading", "type": "textarea", "required": true, "maxLength": 230, "assist": true },
+        {
+          "key": "blocks",
+          "label": "Article body",
+          "help": "The article, one block at a time. Use Heading for a section title, Paragraph for body copy, and Prompt for a copy-and-paste box.",
+          "type": "list",
+          "minItems": 1,
+          "maxItems": 120,
+          "itemFields": [
+            { "key": "type", "label": "Block type", "type": "select", "required": true, "options": [{ "value": "heading", "label": "Heading" }, { "value": "paragraph", "label": "Paragraph" }, { "value": "prompt", "label": "Prompt box" }] },
+            { "key": "heading", "label": "Section heading", "help": "Used by Heading blocks only. 26 characters per line at 360px; 78 is three lines, which is as tall as a section title should get.", "type": "text", "maxLength": 78, "assist": true },
+            { "key": "prompt", "label": "Prompt box text", "help": "Used by Prompt blocks only. Pre-formatted, so your line breaks are kept.", "type": "textarea", "maxLength": 1600, "assist": true },
+            {
+              "key": "runs",
+              "label": "Paragraph text",
+              "help": "Used by Paragraph blocks. Split into fragments only when part of the sentence needs to be bold, italic, code or a link.",
+              "type": "list",
+              "maxItems": 30,
+              "itemFields": [
+                { "key": "text", "label": "Fragment text", "type": "textarea", "required": true, "maxLength": 800, "assist": true },
+                { "key": "style", "label": "Emphasis", "type": "select", "options": [{ "value": "normal", "label": "Normal" }, { "value": "bold", "label": "Bold" }, { "value": "italic", "label": "Italic" }, { "value": "code", "label": "Code" }, { "value": "link", "label": "Link" }] },
+                { "key": "href", "label": "Link target", "help": "Only used when the emphasis is set to Link.", "type": "text", "maxLength": 200 }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "faq",
+          "label": "Quick answers (FAQ)",
+          "help": "Shown at the bottom of the page as \"Quick answers\" and sent to Google as FAQ structured data, so the page and Google always match. Leave empty for an article with no FAQ. Put the answer first, in plain text (no links).",
+          "type": "list",
+          "maxItems": 12,
+          "itemFields": [
+            { "key": "question", "label": "Question", "type": "text", "required": true, "maxLength": 120 },
+            { "key": "answer", "label": "Answer", "type": "textarea", "required": true, "maxLength": 800, "assist": true }
+          ]
+        }
+      ]
     }
   ]
 }

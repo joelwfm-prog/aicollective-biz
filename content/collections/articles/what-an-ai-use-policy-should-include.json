@@ -1,0 +1,238 @@
+{
+  "slug": "what-an-ai-use-policy-should-include",
+  "meta": {
+    "title": "What an AI Use Policy Should Include for a Small or Regulated Team",
+    "description": "What to put in a short AI use policy: approved tools, data that never goes in, human review, who to ask, account rules, disclosure and sign-off. For small Saskatchewan teams.",
+    "ogTitle": "What an AI use policy should include",
+    "ogDescription": "A short AI use policy for small and regulated teams: what to cover and what a policy cannot do.",
+    "twitterCard": "summary_large_image"
+  },
+  "article": {
+    "headline": "What an AI use policy should include for a small or regulated team",
+    "description": "A short AI use policy should cover approved tools and accounts, data that never goes in, human review, who to ask, account rules, disclosure to customers, and sign-off before client data goes in.",
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08"
+  },
+  "crumbLabel": "What an AI use policy should include",
+  "eyebrow": "Guide · Do It Right · ~8 min",
+  "heroTitle": "What an AI use policy should include.",
+  "heroSub": "Eight points for a one-to-two-page policy at a small or regulated Saskatchewan team, and what a policy cannot do.",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "A short AI use policy should say ",
+          "style": "bold"
+        },
+        {
+          "text": "which tools and accounts are approved, what information never goes into them, who checks AI output before it leaves the office, who to ask when someone is unsure, how accounts are handled when people join or leave, and when everyone signs it: before any client data goes into a tool. It sets rules. It does not technically stop a tool from storing what you give it."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Want a fill-in-the-blank starter? Use "
+        },
+        {
+          "text": "Playbook D: Write your AI ground rules in 30 minutes",
+          "style": "link",
+          "href": "small-business-ai-policy-template.html"
+        },
+        {
+          "text": ". This guide goes further, for teams that handle regulated or sensitive information."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "This is general information, not legal advice. If you handle sensitive personal information or aren't sure which rules apply to you, talk to a lawyer or privacy advisor.",
+          "style": "italic"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "heading": "1. Approved tools and accounts"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Name the tools staff may use and the type of account: a business or team account that the office manages, not a personal one. Say who can approve a new tool. Vendors publish different data terms for different plans, so the account type matters. We compare what four vendors say in "
+        },
+        {
+          "text": "Copilot, Claude, ChatGPT or Perplexity: where is your data stored?",
+          "style": "link",
+          "href": "copilot-claude-chatgpt-perplexity-data-storage.html"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "heading": "2. Information that never goes in"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "List the categories, for example client names with contact details, financial records, health information, employee records and anything shared in confidence. A three-way split is easy to follow: never goes in, goes in only with identifying details removed, and fine to use."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "The OPC advises that when you use AI, personal information should be used in line with the purpose it was collected for, and anonymized or de-identified data should be used whenever possible ("
+        },
+        {
+          "text": "OPC: AI, privacy, and your business",
+          "style": "link",
+          "href": "https://priv.gc.ca/en/privacy-topics/technology/artificial-intelligence/ai_business/"
+        },
+        {
+          "text": ")."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "heading": "3. Who checks AI output"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Require a person to read AI output before it goes to a customer, a client or a regulator. The OPC's generative AI principles say accountability for decisions rests with the organization, not with an automated system used to support them ("
+        },
+        {
+          "text": "OPC: Principles for generative AI",
+          "style": "link",
+          "href": "https://www.priv.gc.ca/en/privacy-topics/technology/artificial-intelligence/gd_principles_ai/"
+        },
+        {
+          "text": "). Name the person or role who signs off, by type of document."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "heading": "4. Who is responsible, and who to ask"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Name one person responsible for the policy and for staff questions. The OPC's PIPEDA accountability guidance tells organizations to appoint someone responsible for compliance, to develop and implement personal information policies and practices, and to give employees appropriate privacy training ("
+        },
+        {
+          "text": "OPC: accountability",
+          "style": "link",
+          "href": "https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/p_principle/principles/p_accountability/"
+        },
+        {
+          "text": "). Put that person's name on the page."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "heading": "5. Accounts, access and people leaving"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Say who creates accounts, where logins are kept (a password manager rather than a shared spreadsheet), who owns each shared project or workspace, and what happens when someone leaves: access removed promptly and shared work transferred to someone else."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "heading": "6. Telling customers"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Decide in advance when customers are told that AI was involved. Among the OPC's privacy tips for businesses using AI is to be open and transparent: be able to explain how the tools work, what data they use and how decisions are made ("
+        },
+        {
+          "text": "OPC: AI, privacy, and your business",
+          "style": "link",
+          "href": "https://priv.gc.ca/en/privacy-topics/technology/artificial-intelligence/ai_business/"
+        },
+        {
+          "text": "). If personal information is handled by a provider outside Canada, the OPC's accountability guidance also asks you to be transparent that it may be sent to another jurisdiction."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "heading": "7. Signing, records and review"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Have every person who may use an AI tool at work sign the policy before any client data goes into a tool. Keep the signed copies, and note who approved which tools and when. Review the policy whenever you add a tool, a vendor changes its terms, or a regulator or partner issues new rules."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "In our network partner YourAI Build's "
+        },
+        {
+          "text": "corporate AI training program",
+          "style": "link",
+          "href": "https://yourai.build/services/corporate-ai-training/"
+        },
+        {
+          "text": ", the policy is written with your team after a discovery step that checks what client information may be used with AI, and it is signed at kickoff, before any client data goes into a tool. YourAI Build is part of The AI Collective's network."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "heading": "8. What a policy cannot do"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "A policy sets rules for people. It does not stop a vendor from keeping what you send, and it does not make an organization compliant with privacy law on its own. Your compliance contact or advisor confirms which client information may be used, and your regulator, insurer or business partners may have rules of their own. Saskatchewan also has its own access and privacy laws, overseen by the "
+        },
+        {
+          "text": "Saskatchewan Information and Privacy Commissioner",
+          "style": "link",
+          "href": "https://oipc.sk.ca/"
+        },
+        {
+          "text": "."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "How long should an AI use policy be?",
+      "answer": "Short enough that people read it. One to two pages covering the eight points above is a reasonable target. If something needs more detail, such as vendor settings, keep that in a separate reference that the policy points to."
+    },
+    {
+      "question": "Does a small business have to have an AI use policy?",
+      "answer": "We have not found a Canadian law that requires a small business to have a document called an AI use policy. PIPEDA's accountability principle does expect organizations to develop and implement personal information policies and practices, and a written AI policy is a practical way to cover AI use. Provincial rules or your regulator may add requirements. This is not legal advice."
+    },
+    {
+      "question": "Who should sign it?",
+      "answer": "Every person who may use an AI tool at work, and the owner or manager responsible for it. The point of signing before client data goes into a tool is to give everyone the same starting rule, in writing."
+    }
+  ]
+}
